@@ -42,7 +42,7 @@ A few things about it:
 - The questions follow a schema, and there are checks so a client question never ends up in the developer report. There are about 45 tests on that.
 - It doesn't use API keys. Everything runs through the `claude` CLI.
 - The structure of the build prompt is hard-coded rather than generated, so the model can't water down the important instructions.
-- There are modes for a new build, a legacy app, a duplicate or a revamp, and each one changes what it asks about. That way it doesn't ask about things that are already decided.
+- There are modes for a new build, a legacy app, a duplicate or a revamp, and each one changes what it asks about, so it skips things that are already decided.
 - It handles up to 12 screens per run. On real projects it's come out with around 40 to 60 questions across the two reports.
 
 ## Stack
